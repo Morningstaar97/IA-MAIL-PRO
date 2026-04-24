@@ -1,0 +1,6 @@
+{
+  "name": "InsurDraft Pro",
+  "description": "Transform rough drafts into professional, engaging insurance-specific emails using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Email Transformation", "Insurance Specialized AI", "Professional Tone Management"]
+}
